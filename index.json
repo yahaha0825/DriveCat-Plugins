@@ -3,7 +3,7 @@
     {
       "name": "网盘智能整理",
       "author": "Yahaha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "整理 115 离线视频，统一番号与同名目录，预览并确认广告处理清单。",
       "permissions": [
         "drive.config.list",
@@ -15,9 +15,9 @@
       ],
       "source_url": "https://github.com/yahaha0825/DriveCat-Plugins",
       "signature_url": "",
-      "download_url": "smart-organizer-0.1.0.zip",
-      "updated_at": "2026-12-28T18:59:48Z",
-      "changelog": "支持 115 同名目录、按原名保留版本、隔离与人工复核。"
+      "download_url": "smart-organizer-0.1.1.zip",
+      "updated_at": "2026-12-28T19:44:51Z",
+      "changelog": "同一番号目录内保留从 A 开始的连续分集，区分集号 C 与中文字幕。识别「最新位址獲取」广告 TXT，支持逐集预览。"
     }
   ]
 }
