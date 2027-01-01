@@ -3,20 +3,22 @@
     {
       "name": "网盘智能整理",
       "author": "Yahaha",
-      "version": "0.1.1",
-      "description": "115 网盘文件整理工具。",
+      "version": "0.2.0",
+      "description": "仅限单用户 DriveCat。115 影视和番号分开整理，先预览再确认。",
       "permissions": [
         "drive.config.list",
         "drive.list",
         "drive.rename",
         "drive.move",
         "drive.upload",
-        "drive.delete"
+        "drive.delete",
+        "fs.read",
+        "fs.write"
       ],
       "source_url": "https://github.com/yahaha0825/DriveCat-Plugins",
       "signature_url": "",
-      "download_url": "smart-organizer-0.1.1.zip",
-      "updated_at": "2026-12-28T19:44:51Z",
+      "download_url": "smart-organizer-0.2.0.zip",
+      "updated_at": "2026-12-31T20:46:32Z",
       "changelog": ""
     }
   ]

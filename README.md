@@ -10,4 +10,4 @@ https://yahaha0825.github.io/DriveCat-Plugins
 
 | 插件 | 版本 | 下载 |
 | --- | --- | --- |
-| 网盘智能整理 | v0.1.1 | [安装包](smart-organizer-0.1.1.zip) |
+| 网盘智能整理 | v0.2.0 | [安装包](smart-organizer-0.2.0.zip) |
