@@ -10,4 +10,6 @@ https://yahaha0825.github.io/DriveCat-Plugins
 
 | 插件 | 版本 | 下载 |
 | --- | --- | --- |
-| 网盘智能整理 | v0.2.0 | [安装包](smart-organizer-0.2.0.zip) |
+| 网盘智能整理 | v0.2.1 | [安装包](smart-organizer-0.2.1.zip) |
+
+支持 115 和 Google Drive。个人盘和共享盘需分别在 DriveCat 中绑定，同一网盘内先预览再确认。请勿同时运行其他整理任务。

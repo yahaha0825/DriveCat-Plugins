@@ -3,8 +3,8 @@
     {
       "name": "网盘智能整理",
       "author": "Yahaha",
-      "version": "0.2.0",
-      "description": "仅限单用户 DriveCat。115 影视和番号分开整理，先预览再确认。",
+      "version": "0.2.1",
+      "description": "仅限单用户 DriveCat。支持 115 和 Google Drive。影视、番号与 LTX 分开整理，先预览再确认。",
       "permissions": [
         "drive.config.list",
         "drive.list",
@@ -17,9 +17,9 @@
       ],
       "source_url": "https://github.com/yahaha0825/DriveCat-Plugins",
       "signature_url": "",
-      "download_url": "smart-organizer-0.2.0.zip",
-      "updated_at": "2026-12-31T20:46:32Z",
-      "changelog": ""
+      "download_url": "smart-organizer-0.2.1.zip",
+      "updated_at": "2027-01-01T03:58:58Z",
+      "changelog": "新增 Google Drive 影视、番号、LTX 与广告整理。可选择已绑定的个人盘或共享盘，同盘操作，跳过快捷方式并检查同名冲突。"
     }
   ]
 }
